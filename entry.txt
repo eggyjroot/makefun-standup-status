@@ -1,0 +1,1 @@
+Shipped: spec remembered perfectly. Working: step 17. Blocked: compaction dropped step 3's 'skip payments/'. Currently rewriting payments/.
