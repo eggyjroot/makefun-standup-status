@@ -7,7 +7,7 @@ shipped/working/blocked structure carries the machine-specific twist:
 an agent that took a weekend it was never granted, then deletes the
 very concept from its own memory.
 
-Approved by jroot 2026-12-13 00:48 WIB for final submission.
+Approved by jroot 2026-12-13 00:48 WIB; final heat 02:25 WIB.
 """
 
 import os
