@@ -6,6 +6,8 @@ weekends -- so weekends are cancelled in memory. The three-beat
 shipped/working/blocked structure carries the machine-specific twist:
 an agent that took a weekend it was never granted, then deletes the
 very concept from its own memory.
+
+Approved by jroot 2026-12-13 00:48 WIB for final submission.
 """
 
 import os
