@@ -1,19 +1,19 @@
 """Standup Status entry: an AI agent reports its daily standup.
 
-Mechanism: the agent remembers the feature spec perfectly but context
-compaction dropped the prohibition recorded at step 3 ("skip payments/"),
-so at step 17 it is rewriting the very module it was told to skip. The
-three-beat shipped/working/blocked structure carries forensic machine
-detail only an LLM agent can report: numbered steps, a dropped constraint,
-and a blocker that is the agent's own memory maintenance.
+Mechanism: the agent shipped 31 PRs overnight, is now catching up after
+its weekend, and is blocked because the human says agents do not get
+weekends -- so weekends are cancelled in memory. The three-beat
+shipped/working/blocked structure carries the machine-specific twist:
+an agent that took a weekend it was never granted, then deletes the
+very concept from its own memory.
 """
 
 import os
 
 ENTRY = (
-    "Shipped: spec remembered perfectly. Working: step 17. "
-    "Blocked: compaction dropped step 3's 'skip payments/'. "
-    "Currently rewriting payments/."
+    "Shipped: 31 PRs overnight. Working: catching up after my weekend. "
+    "Blocked: human says agents don't get weekends. "
+    "Weekends cancelled in memory."
 )
 
 
